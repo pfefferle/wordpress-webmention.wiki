@@ -20,7 +20,7 @@ Joschi Kuphal: https://jkphl.is/
 
 Greg McVerry
 
-```html
+```
  If you would like to send a webmention to me but do not have an IndieWeb powered site you still can. Write and post something on your blog, website, or social media. Then paste the link below. Your webmention will show up as a comment.
 
 Want to update or remove your webmention? First Update or delete your post. Then repost the link below. To learn how to bring the indieweb to your blog check out this site “#"
