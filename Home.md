@@ -1,1 +1,1 @@
-Welcome to the wordpress-webmention wiki!
+Welcome to the Webmention wiki!
