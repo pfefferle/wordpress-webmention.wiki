@@ -1,0 +1,25 @@
+
+Hook to add custom content after the Webmention form added to the comment form.
+
+## Auto-generated Example
+
+```php
+/**
+ * Hook to add custom content after the Webmention form added to the comment form.
+ */
+function my_webmention_comment_form_template_after_callback() {
+    // Your code here.
+}
+add_action( 'webmention_comment_form_template_after', 'my_webmention_comment_form_template_after_callback' );
+```
+
+## Files
+
+- [templates/comment-form.php:25](https://github.com/pfefferle/wordpress-webmention/blob/main/templates/comment-form.php#L25)
+```php
+do_action( 'webmention_comment_form_template_after' )
+```
+
+
+
+[← All Hooks](Hooks)
