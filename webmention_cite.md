@@ -20,7 +20,7 @@ add_filter( 'webmention_cite', 'my_webmention_cite_callback' );
 
 ## Files
 
-- [includes/class-comment-walker.php:206](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-comment-walker.php#L206)
+- [includes/class-comment-walker.php:209](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-comment-walker.php#L209)
 ```php
 apply_filters( 'webmention_cite', '<small>&nbsp;@&nbsp;<cite><a href="%1s">%2s</a></cite></small>' )
 ```
