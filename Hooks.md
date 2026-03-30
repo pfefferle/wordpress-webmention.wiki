@@ -70,7 +70,6 @@
 
 - [`webmention_comment_form_template_after`](webmention_comment_form_template_after) Hook to add custom content after the Webmention form added to the comment form.
 - [`webmention_comment_form_template_before`](webmention_comment_form_template_before) Hook to add custom content before the Webmention form added to the comment form.
-- [`webmention_form_submit_text`](webmention_form_submit_text)
 
 ## comment.php
 
@@ -86,6 +85,7 @@
 - [`webmention_endpoint_form_after_input_fields`](webmention_endpoint_form_after_input_fields)
 - [`webmention_endpoint_form_before_form`](webmention_endpoint_form_before_form)
 - [`webmention_endpoint_form_before_input_fields`](webmention_endpoint_form_before_input_fields)
+- [`webmention_form_submit_text`](webmention_form_submit_text)
 
 ## functions.php
 
