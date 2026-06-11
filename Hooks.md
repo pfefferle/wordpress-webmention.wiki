@@ -44,10 +44,11 @@
 - [`webmention_endpoint_form`](webmention_endpoint_form)
 - [`webmention_post`](webmention_post) Fires when a webmention is created.
 - [`webmention_schedule_message`](webmention_schedule_message)
-- [`webmention_success_message`](webmention_success_message)
+- [`webmention_success_message`](webmention_success_message) Filters the message that is returned when a Webmention was received successfully.
 - [`webmention_supported_delete_codes`](webmention_supported_delete_codes)
 - [`webmention_target_updated_notification`](webmention_target_updated_notification) Fires if the received webmention is not a response but just an update notification.
 - [`webmention_unknown_type`](webmention_unknown_type) Fires if an Unregistered Comment Type is About to Be Added
+- [`webmention_update_message`](webmention_update_message) Filters the message that is returned when a Webmention already exists and was updated.
 
 ## class-request.php
 

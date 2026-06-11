@@ -1,33 +1,36 @@
+
+Filters the message that is returned when a Webmention was received successfully.
+
 ## Auto-generated Example
 
 ```php
 /**
- * Callback function for the 'webmention_success_message' filter.
+ * Filters the message that is returned when a Webmention was received successfully.
  *
- * @param mixed $esc_html__ 
- * @return mixed The filtered value.
+ * @param string $message 
+ * @return string The filtered value.
  */
-function my_webmention_success_message_callback( $esc_html__ ) {
+function my_webmention_success_message_callback( string $message ) {
     // Your code here.
-    return $esc_html__;
+    return $message;
 }
 add_filter( 'webmention_success_message', 'my_webmention_success_message_callback' );
 ```
 
 ## Parameters
 
-- `$esc_html__`
+- *`string`* `$message` The success message.
 
 ## Files
 
 - [includes/class-receiver.php:412](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L412)
 ```php
-apply_filters( 'webmention_success_message', esc_html__( 'Webmention was successful', 'webmention' ) )
+apply_filters( 'webmention_success_message', esc_html__( 'Thank you! Your Webmention has been received.', 'webmention' ) )
 ```
 
-- [includes/class-receiver.php:488](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L488)
+- [includes/class-receiver.php:498](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L498)
 ```php
-apply_filters( 'webmention_success_message', esc_html__( 'Webmention was successful', 'webmention' ) )
+apply_filters( 'webmention_success_message', esc_html__( 'Thank you! Your Webmention has been received.', 'webmention' ) )
 ```
 
 
