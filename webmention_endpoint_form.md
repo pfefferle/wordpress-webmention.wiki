@@ -20,7 +20,7 @@ add_filter( 'webmention_endpoint_form', 'my_webmention_endpoint_form_callback' )
 
 ## Files
 
-- [includes/class-receiver.php:214](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L214)
+- [includes/class-receiver.php:221](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L221)
 ```php
 apply_filters( 'webmention_endpoint_form', WEBMENTION_PLUGIN_DIR . 'templates/endpoint-form.php' )
 ```
