@@ -23,7 +23,7 @@ add_action( 'sideload_webmention_avatar', 'my_sideload_webmention_avatar_callbac
 
 ## Files
 
-- [includes/class-avatar-store.php:226](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-avatar-store.php#L226)
+- [includes/class-avatar-store.php:229](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-avatar-store.php#L229)
 ```php
 do_action( 'sideload_webmention_avatar', $comment, $avatar_url )
 ```
