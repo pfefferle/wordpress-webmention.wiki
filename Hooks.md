@@ -52,8 +52,11 @@
 
 ## class-request.php
 
-- [`http_headers_useragent`](http_headers_useragent)
 - [`webmention_request_get_args`](webmention_request_get_args)
+
+## class-response.php
+
+- [`webmention_http_error_codes`](webmention_http_error_codes) Filter the mapping of HTTP status codes to Webmention error codes.
 
 ## class-sender.php
 
@@ -66,6 +69,10 @@
 ## class-upgrade.php
 
 - [`webmention_migrate`](webmention_migrate) Fires when the system has to be migrated.
+
+## class-vouch.php
+
+- [`http_headers_useragent`](http_headers_useragent)
 
 ## comment-form.php
 
