@@ -60,6 +60,7 @@
 
 ## class-sender.php
 
+- [`http_headers_useragent`](http_headers_useragent)
 - [`send_webmention`](send_webmention)
 - [`webmention_links`](webmention_links)
 - [`webmention_post_send`](webmention_post_send)
@@ -69,10 +70,6 @@
 ## class-upgrade.php
 
 - [`webmention_migrate`](webmention_migrate) Fires when the system has to be migrated.
-
-## class-vouch.php
-
-- [`http_headers_useragent`](http_headers_useragent)
 
 ## comment-form.php
 
