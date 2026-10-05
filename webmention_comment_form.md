@@ -1,26 +1,29 @@
+
+Filter the template used to render the Webmention form.
+
 ## Auto-generated Example
 
 ```php
 /**
- * Callback function for the 'webmention_comment_form' filter.
+ * Filter the template used to render the Webmention form.
  *
- * @param mixed $WEBMENTION_PLUGIN_DIR.'templates/comment-form.php' 
- * @return mixed The filtered value.
+ * @param string $template 
+ * @return string The filtered value.
  */
-function my_webmention_comment_form_callback( WEBMENTION_PLUGIN_DIR.'templates/comment-form.php' ) {
+function my_webmention_comment_form_callback( string $template ) {
     // Your code here.
-    return WEBMENTION_PLUGIN_DIR.'templates/comment-form.php';
+    return $template;
 }
 add_filter( 'webmention_comment_form', 'my_webmention_comment_form_callback' );
 ```
 
 ## Parameters
 
-- `WEBMENTION_PLUGIN_DIR.'templates/comment-form.php'`
+- *`string`* `$template` The template path.
 
 ## Files
 
-- [includes/functions.php:616](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L616)
+- [includes/functions.php:664](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L664)
 ```php
 apply_filters( 'webmention_comment_form', WEBMENTION_PLUGIN_DIR . 'templates/comment-form.php' )
 ```

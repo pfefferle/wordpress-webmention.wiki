@@ -25,7 +25,7 @@ add_filter( 'webmention_form_submit_text', 'my_webmention_form_submit_text_callb
 apply_filters( 'webmention_form_submit_text', __( 'Ping me!', 'webmention' ) )
 ```
 
-- [templates/comment-form.php:16](https://github.com/pfefferle/wordpress-webmention/blob/main/templates/comment-form.php#L16)
+- [templates/comment-form.php:40](https://github.com/pfefferle/wordpress-webmention/blob/main/templates/comment-form.php#L40)
 ```php
 apply_filters( 'webmention_form_submit_text', __( 'Ping me!', 'webmention' ) )
 ```

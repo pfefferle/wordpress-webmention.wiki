@@ -97,7 +97,7 @@
 - [`get_avatar_comment_types`](get_avatar_comment_types) Filters the list of allowed comment types for retrieving avatars.
 - [`registered_webmention_comment_type`](registered_webmention_comment_type) Fires after a Webmention comment type is registered.
 - [`separate_webmentions_from_comments`](separate_webmentions_from_comments)
-- [`webmention_comment_form`](webmention_comment_form)
+- [`webmention_comment_form`](webmention_comment_form) Filter the template used to render the Webmention form.
 - [`webmention_comment_string`](webmention_comment_string) Filters the returned comment type string.
 - [`webmention_comment_type`](webmention_comment_type)
 - [`webmention_endpoint`](webmention_endpoint)
@@ -106,4 +106,5 @@
 - [`webmention_process_type`](webmention_process_type)
 - [`webmention_refresh`](webmention_refresh)
 - [`webmention_site_supports_blocks`](webmention_site_supports_blocks) Allow plugins to disable block editor support,
+- [`webmention_use_block_hooks`](webmention_use_block_hooks) Filter whether the Webmention form block is added through Block Hooks.
 - [`webmentions_open`](webmentions_open) Filters whether the current post is open for webmentions.
