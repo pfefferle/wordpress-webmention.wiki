@@ -23,7 +23,7 @@ add_filter( 'webmention_http_error_codes', 'my_webmention_http_error_codes_callb
 
 ## Files
 
-- [includes/class-response.php:405](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-response.php#L405)
+- [includes/class-response.php:408](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-response.php#L408)
 ```php
 apply_filters(
 			'webmention_http_error_codes',
