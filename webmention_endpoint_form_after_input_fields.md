@@ -12,7 +12,7 @@ add_action( 'webmention_endpoint_form_after_input_fields', 'my_webmention_endpoi
 
 ## Files
 
-- [templates/endpoint-form.php:140](https://github.com/pfefferle/wordpress-webmention/blob/main/templates/endpoint-form.php#L140)
+- [templates/endpoint-form.php:141](https://github.com/pfefferle/wordpress-webmention/blob/main/templates/endpoint-form.php#L141)
 ```php
 do_action( 'webmention_endpoint_form_after_input_fields' )
 ```

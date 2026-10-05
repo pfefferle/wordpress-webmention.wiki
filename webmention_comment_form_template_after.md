@@ -15,7 +15,7 @@ add_action( 'webmention_comment_form_template_after', 'my_webmention_comment_for
 
 ## Files
 
-- [templates/comment-form.php:56](https://github.com/pfefferle/wordpress-webmention/blob/main/templates/comment-form.php#L56)
+- [templates/comment-form.php:57](https://github.com/pfefferle/wordpress-webmention/blob/main/templates/comment-form.php#L57)
 ```php
 do_action( 'webmention_comment_form_template_after' )
 ```
