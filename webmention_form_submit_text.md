@@ -20,7 +20,7 @@ add_filter( 'webmention_form_submit_text', 'my_webmention_form_submit_text_callb
 
 ## Files
 
-- [templates/endpoint-form.php:138](https://github.com/pfefferle/wordpress-webmention/blob/main/templates/endpoint-form.php#L138)
+- [templates/endpoint-form.php:137](https://github.com/pfefferle/wordpress-webmention/blob/main/templates/endpoint-form.php#L137)
 ```php
 apply_filters( 'webmention_form_submit_text', __( 'Send Webmention', 'webmention' ) )
 ```

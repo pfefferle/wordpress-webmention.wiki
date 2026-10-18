@@ -12,7 +12,7 @@ add_action( 'webmention_endpoint_form_before_form', 'my_webmention_endpoint_form
 
 ## Files
 
-- [templates/endpoint-form.php:124](https://github.com/pfefferle/wordpress-webmention/blob/main/templates/endpoint-form.php#L124)
+- [templates/endpoint-form.php:123](https://github.com/pfefferle/wordpress-webmention/blob/main/templates/endpoint-form.php#L123)
 ```php
 do_action( 'webmention_endpoint_form_before_form' )
 ```
