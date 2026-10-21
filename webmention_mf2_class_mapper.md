@@ -20,7 +20,7 @@ add_filter( 'webmention_mf2_class_mapper', 'my_webmention_mf2_class_mapper_callb
 
 ## Files
 
-- [includes/handler/class-mf2.php:729](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/handler/class-mf2.php#L729)
+- [includes/handler/class-mf2.php:723](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/handler/class-mf2.php#L723)
 ```php
 apply_filters( 'webmention_mf2_class_mapper', $class_mapper )
 ```
