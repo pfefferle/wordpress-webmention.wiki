@@ -52,6 +52,7 @@
 
 ## class-request.php
 
+- [`http_headers_useragent`](http_headers_useragent)
 - [`webmention_request_get_args`](webmention_request_get_args)
 
 ## class-response.php
@@ -60,7 +61,6 @@
 
 ## class-sender.php
 
-- [`http_headers_useragent`](http_headers_useragent)
 - [`send_webmention`](send_webmention)
 - [`webmention_links`](webmention_links)
 - [`webmention_post_send`](webmention_post_send)
