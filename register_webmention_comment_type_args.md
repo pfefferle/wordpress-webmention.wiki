@@ -25,7 +25,7 @@ add_filter( 'register_webmention_comment_type_args', 'my_register_webmention_com
 
 ## Files
 
-- [includes/class-comment-type.php:97](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-comment-type.php#L97)
+- [includes/class-comment-type.php:99](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-comment-type.php#L99)
 ```php
 apply_filters( 'register_webmention_comment_type_args', $args, $this->name )
 ```
