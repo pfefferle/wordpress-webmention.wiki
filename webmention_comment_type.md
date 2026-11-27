@@ -20,7 +20,7 @@ add_filter( 'webmention_comment_type', 'my_webmention_comment_type_callback' );
 
 ## Files
 
-- [includes/functions.php:370](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L370)
+- [includes/functions.php:393](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L393)
 ```php
 apply_filters( 'webmention_comment_type', WEBMENTION_COMMENT_TYPE )
 ```

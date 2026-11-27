@@ -25,7 +25,7 @@ add_filter( 'webmention_site_supports_blocks', 'my_webmention_site_supports_bloc
 
 ## Files
 
-- [includes/functions.php:817](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L817)
+- [includes/functions.php:840](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L840)
 ```php
 apply_filters( 'webmention_site_supports_blocks', $return )
 ```

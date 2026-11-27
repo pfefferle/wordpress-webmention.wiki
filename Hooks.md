@@ -102,6 +102,7 @@
 - [`webmention_comment_type`](webmention_comment_type)
 - [`webmention_endpoint`](webmention_endpoint)
 - [`webmention_form_text`](webmention_form_text)
+- [`webmention_nomention_class`](webmention_nomention_class) Filters the CSS class name used to prevent sending Webmentions for a link.
 - [`webmention_post_id`](webmention_post_id)
 - [`webmention_process_type`](webmention_process_type)
 - [`webmention_refresh`](webmention_refresh)
