@@ -23,7 +23,7 @@ add_filter( 'webmention_comment_form', 'my_webmention_comment_form_callback' );
 
 ## Files
 
-- [includes/functions.php:687](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L687)
+- [includes/functions.php:689](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L689)
 ```php
 apply_filters( 'webmention_comment_form', WEBMENTION_PLUGIN_DIR . 'templates/comment-form.php' )
 ```

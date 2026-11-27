@@ -18,7 +18,7 @@ add_action( 'webmention_comment_metadata', 'my_webmention_comment_metadata_callb
 
 ## Files
 
-- [includes/class-comment-walker.php:258](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-comment-walker.php#L258)
+- [includes/class-comment-walker.php:260](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-comment-walker.php#L260)
 ```php
 do_action( 'webmention_comment_metadata', $comment )
 ```

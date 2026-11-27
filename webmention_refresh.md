@@ -22,7 +22,7 @@ add_filter( 'webmention_refresh', 'my_webmention_refresh_callback', 10, 2 );
 
 ## Files
 
-- [includes/functions.php:768](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L768)
+- [includes/functions.php:770](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L770)
 ```php
 apply_filters( 'webmention_refresh', $commentdata, $comment->comment_ID )
 ```
