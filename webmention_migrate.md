@@ -23,7 +23,7 @@ add_action( 'webmention_migrate', 'my_webmention_migrate_callback', 10, 2 );
 
 ## Files
 
-- [includes/class-upgrade.php:120](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-upgrade.php#L120)
+- [includes/class-upgrade.php:123](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-upgrade.php#L123)
 ```php
 \do_action( 'webmention_migrate', $version_from_db, WEBMENTION_VERSION )
 ```
