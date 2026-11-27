@@ -22,7 +22,7 @@ add_filter( 'webmention_item_commentdata_array', 'my_webmention_item_commentdata
 
 ## Files
 
-- [includes/entity/class-item.php:543](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/entity/class-item.php#L543)
+- [includes/entity/class-item.php:576](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/entity/class-item.php#L576)
 ```php
 apply_filters( 'webmention_item_commentdata_array', $comment, $this )
 ```
