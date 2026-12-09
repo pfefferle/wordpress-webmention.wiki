@@ -22,9 +22,9 @@ add_filter( 'webmention_links', 'my_webmention_links_callback', 10, 2 );
 
 ## Files
 
-- [includes/class-sender.php:263](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-sender.php#L263)
+- [includes/class-sender.php:260](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-sender.php#L260)
 ```php
-apply_filters( 'webmention_links', $urls, $post_id )
+\apply_filters( 'webmention_links', $urls, $post_id )
 ```
 
 

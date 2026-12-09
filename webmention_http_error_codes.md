@@ -23,9 +23,9 @@ add_filter( 'webmention_http_error_codes', 'my_webmention_http_error_codes_callb
 
 ## Files
 
-- [includes/class-response.php:408](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-response.php#L408)
+- [includes/class-response.php:404](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-response.php#L404)
 ```php
-apply_filters(
+\apply_filters(
 			'webmention_http_error_codes',
 			array(
 				404 => 'resource_not_found',

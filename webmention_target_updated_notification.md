@@ -21,9 +21,9 @@ add_action( 'webmention_target_updated_notification', 'my_webmention_target_upda
 
 ## Files
 
-- [includes/class-receiver.php:412](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L412)
+- [includes/class-receiver.php:407](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L407)
 ```php
-do_action( 'webmention_target_updated_notification', $commentdata )
+\do_action( 'webmention_target_updated_notification', $commentdata )
 ```
 
 

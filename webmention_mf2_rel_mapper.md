@@ -20,9 +20,9 @@ add_filter( 'webmention_mf2_rel_mapper', 'my_webmention_mf2_rel_mapper_callback'
 
 ## Files
 
-- [includes/handler/class-mf2.php:715](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/handler/class-mf2.php#L715)
+- [includes/handler/class-mf2.php:712](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/handler/class-mf2.php#L712)
 ```php
-apply_filters( 'webmention_mf2_rel_mapper', $rel_mapper )
+\apply_filters( 'webmention_mf2_rel_mapper', $rel_mapper )
 ```
 
 

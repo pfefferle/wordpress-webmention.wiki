@@ -22,9 +22,9 @@ add_filter( 'webmention_handler_mf2_set_properties', 'my_webmention_handler_mf2_
 
 ## Files
 
-- [includes/handler/class-mf2.php:115](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/handler/class-mf2.php#L115)
+- [includes/handler/class-mf2.php:112](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/handler/class-mf2.php#L112)
 ```php
-apply_filters( 'webmention_handler_mf2_set_properties', array(), $this )
+\apply_filters( 'webmention_handler_mf2_set_properties', array(), $this )
 ```
 
 

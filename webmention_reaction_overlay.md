@@ -20,9 +20,9 @@ add_filter( 'webmention_reaction_overlay', 'my_webmention_reaction_overlay_callb
 
 ## Files
 
-- [includes/class-comment-walker.php:54](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-comment-walker.php#L54)
+- [includes/class-comment-walker.php:50](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-comment-walker.php#L50)
 ```php
-apply_filters( 'webmention_reaction_overlay', true )
+\apply_filters( 'webmention_reaction_overlay', true )
 ```
 
 

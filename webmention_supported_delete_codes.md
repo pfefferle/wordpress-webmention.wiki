@@ -20,9 +20,9 @@ add_filter( 'webmention_supported_delete_codes', 'my_webmention_supported_delete
 
 ## Files
 
-- [includes/class-receiver.php:761](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L761)
+- [includes/class-receiver.php:756](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L756)
 ```php
-apply_filters(
+\apply_filters(
 			'webmention_supported_delete_codes',
 			array(
 				'resource_not_found',

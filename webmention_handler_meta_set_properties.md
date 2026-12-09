@@ -22,9 +22,9 @@ add_filter( 'webmention_handler_meta_set_properties', 'my_webmention_handler_met
 
 ## Files
 
-- [includes/handler/class-meta.php:100](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/handler/class-meta.php#L100)
+- [includes/handler/class-meta.php:98](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/handler/class-meta.php#L98)
 ```php
-apply_filters( 'webmention_handler_meta_set_properties', array(), $this )
+\apply_filters( 'webmention_handler_meta_set_properties', array(), $this )
 ```
 
 

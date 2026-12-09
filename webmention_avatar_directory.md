@@ -22,9 +22,9 @@ add_filter( 'webmention_avatar_directory', 'my_webmention_avatar_directory_callb
 
 ## Files
 
-- [includes/class-avatar-store.php:31](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-avatar-store.php#L31)
+- [includes/class-avatar-store.php:29](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-avatar-store.php#L29)
 ```php
-apply_filters( 'webmention_avatar_directory', $upload_dir, $url )
+\apply_filters( 'webmention_avatar_directory', $upload_dir, $url )
 ```
 
 

@@ -20,9 +20,9 @@ add_action( 'send_webmention', 'my_send_webmention_callback', 10, 2 );
 
 ## Files
 
-- [includes/class-sender.php:121](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-sender.php#L121)
+- [includes/class-sender.php:118](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-sender.php#L118)
 ```php
-do_action( 'send_webmention', $source, $target )
+\do_action( 'send_webmention', $source, $target )
 ```
 
 

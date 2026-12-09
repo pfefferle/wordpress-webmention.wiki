@@ -22,9 +22,9 @@ add_filter( 'webmention_server_url', 'my_webmention_server_url_callback', 10, 2 
 
 ## Files
 
-- [includes/class-sender.php:186](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-sender.php#L186)
+- [includes/class-sender.php:183](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-sender.php#L183)
 ```php
-apply_filters( 'webmention_server_url', $webmention_server_url, $target )
+\apply_filters( 'webmention_server_url', $webmention_server_url, $target )
 ```
 
 

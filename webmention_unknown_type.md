@@ -21,9 +21,9 @@ add_action( 'webmention_unknown_type', 'my_webmention_unknown_type_callback' );
 
 ## Files
 
-- [includes/class-receiver.php:433](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L433)
+- [includes/class-receiver.php:428](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L428)
 ```php
-do_action( 'webmention_unknown_type', $commentdata )
+\do_action( 'webmention_unknown_type', $commentdata )
 ```
 
 

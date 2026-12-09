@@ -22,9 +22,9 @@ add_filter( 'webmention_handler_jsonld_set_properties', 'my_webmention_handler_j
 
 ## Files
 
-- [includes/handler/class-jsonld.php:126](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/handler/class-jsonld.php#L126)
+- [includes/handler/class-jsonld.php:124](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/handler/class-jsonld.php#L124)
 ```php
-apply_filters( 'webmention_handler_jsonld_set_properties', array(), $this )
+\apply_filters( 'webmention_handler_jsonld_set_properties', array(), $this )
 ```
 
 

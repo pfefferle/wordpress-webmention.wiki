@@ -12,7 +12,7 @@ All verification functions and content generation functions are added to the com
  * All verification functions and content generation functions are added to the comment data.
  *
  * @param array $commentdata 
- * @return array|null|WP_Error $commentdata The Filtered Comment Array or a WP_Error object.
+ * @return array|null|\WP_Error $commentdata The Filtered Comment Array or a WP_Error object.
  */
 function my_webmention_comment_data_callback( array $commentdata ) {
     // Your code here.
@@ -27,13 +27,13 @@ add_filter( 'webmention_comment_data', 'my_webmention_comment_data_callback' );
 
 ## Returns
 
-`array|null|WP_Error` $commentdata The Filtered Comment Array or a WP_Error object.
+`array|null|\WP_Error` $commentdata The Filtered Comment Array or a WP_Error object.
 
 ## Files
 
-- [includes/class-receiver.php:384](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L384)
+- [includes/class-receiver.php:379](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L379)
 ```php
-apply_filters( 'webmention_comment_data', $commentdata )
+\apply_filters( 'webmention_comment_data', $commentdata )
 ```
 
 

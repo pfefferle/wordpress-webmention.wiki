@@ -20,9 +20,9 @@ add_filter( 'webmention_request_get_args', 'my_webmention_request_get_args_callb
 
 ## Files
 
-- [includes/class-request.php:98](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-request.php#L98)
+- [includes/class-request.php:96](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-request.php#L96)
 ```php
-apply_filters( 'webmention_request_get_args', $args )
+\apply_filters( 'webmention_request_get_args', $args )
 ```
 
 
