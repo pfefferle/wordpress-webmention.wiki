@@ -23,12 +23,12 @@ add_filter( 'webmention_success_message', 'my_webmention_success_message_callbac
 
 ## Files
 
-- [includes/class-receiver.php:414](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L414)
+- [includes/class-receiver.php:416](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L416)
 ```php
 \apply_filters( 'webmention_success_message', \esc_html__( 'Thank you! Your Webmention has been received.', 'webmention' ) )
 ```
 
-- [includes/class-receiver.php:500](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L500)
+- [includes/class-receiver.php:502](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L502)
 ```php
 \apply_filters( 'webmention_success_message', \esc_html__( 'Thank you! Your Webmention has been received.', 'webmention' ) )
 ```

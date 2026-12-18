@@ -20,17 +20,17 @@ add_filter( 'http_headers_useragent', 'my_http_headers_useragent_callback' );
 
 ## Files
 
-- [includes/class-request.php:88](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-request.php#L88)
-```php
-\apply_filters( 'http_headers_useragent', 'WordPress/' . $wp_version . '; ' . \get_bloginfo( 'url' ) )
-```
-
 - [includes/class-sender.php:187](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-sender.php#L187)
 ```php
 \apply_filters( 'http_headers_useragent', 'WordPress/' . $wp_version . '; ' . \get_bloginfo( 'url' ) )
 ```
 
 - [includes/class-vouch.php:82](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-vouch.php#L82)
+```php
+\apply_filters( 'http_headers_useragent', 'WordPress/' . $wp_version . '; ' . \get_bloginfo( 'url' ) )
+```
+
+- [includes/class-request.php:88](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-request.php#L88)
 ```php
 \apply_filters( 'http_headers_useragent', 'WordPress/' . $wp_version . '; ' . \get_bloginfo( 'url' ) )
 ```

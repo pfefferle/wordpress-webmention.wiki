@@ -20,7 +20,7 @@ add_filter( 'webmention_supported_delete_codes', 'my_webmention_supported_delete
 
 ## Files
 
-- [includes/class-receiver.php:756](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L756)
+- [includes/class-receiver.php:758](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L758)
 ```php
 \apply_filters(
 			'webmention_supported_delete_codes',

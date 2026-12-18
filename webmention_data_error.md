@@ -25,7 +25,7 @@ add_action( 'webmention_data_error', 'my_webmention_data_error_callback' );
 
 ## Files
 
-- [includes/class-receiver.php:389](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L389)
+- [includes/class-receiver.php:391](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L391)
 ```php
 \do_action( 'webmention_data_error', $commentdata )
 ```

@@ -20,7 +20,12 @@ add_filter( 'webmention_comment_template', 'my_webmention_comment_template_callb
 
 ## Files
 
-- [includes/class-comment.php:265](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-comment.php#L265)
+- [includes/class-comment.php:279](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-comment.php#L279)
+```php
+\apply_filters( 'webmention_comment_template', WEBMENTION_PLUGIN_DIR . 'templates/comment.php' )
+```
+
+- [includes/class-comment.php:311](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-comment.php#L311)
 ```php
 \apply_filters( 'webmention_comment_template', WEBMENTION_PLUGIN_DIR . 'templates/comment.php' )
 ```

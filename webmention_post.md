@@ -27,7 +27,7 @@ add_action( 'webmention_post', 'my_webmention_post_callback', 10, 2 );
 
 ## Files
 
-- [includes/class-receiver.php:465](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L465)
+- [includes/class-receiver.php:467](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L467)
 ```php
 \do_action( 'webmention_post', $commentdata['comment_ID'], $commentdata )
 ```
