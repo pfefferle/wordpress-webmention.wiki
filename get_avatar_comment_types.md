@@ -23,7 +23,7 @@ add_filter( 'get_avatar_comment_types', 'my_get_avatar_comment_types_callback' )
 
 ## Files
 
-- [includes/functions.php:283](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L283)
+- [includes/functions.php:285](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L285)
 ```php
 \apply_filters( 'get_avatar_comment_types', array( 'comment' ) )
 ```

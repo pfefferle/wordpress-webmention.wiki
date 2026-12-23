@@ -17,24 +17,24 @@ add_filter( 'webmention_post_id', 'my_webmention_post_id_callback', 10, 2 );
 
 ## Parameters
 
-- `$id` Other variable names: `$get_option`
+- `$id`
 - *`string`* `$url`
 
 ## Files
 
 - [includes/functions.php:175](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L175)
 ```php
-\apply_filters( 'webmention_post_id', $id, $url )
+\apply_filters( 'webmention_post_id', ( $id && \is_post_publicly_viewable( $id ) ) ? $id : 0, $url )
 ```
 
-- [includes/functions.php:179](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L179)
+- [includes/functions.php:181](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L181)
 ```php
-\apply_filters( 'webmention_post_id', \get_option( 'webmention_home_mentions' ), $url )
+\apply_filters( 'webmention_post_id', ( $id && \is_post_publicly_viewable( $id ) ) ? $id : 0, $url )
 ```
 
-- [includes/functions.php:195](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L195)
+- [includes/functions.php:197](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L197)
 ```php
-\apply_filters( 'webmention_post_id', $id, $url )
+\apply_filters( 'webmention_post_id', ( $id && \is_post_publicly_viewable( $id ) ) ? $id : 0, $url )
 ```
 
 

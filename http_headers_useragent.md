@@ -20,7 +20,7 @@ add_filter( 'http_headers_useragent', 'my_http_headers_useragent_callback' );
 
 ## Files
 
-- [includes/class-sender.php:187](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-sender.php#L187)
+- [includes/class-sender.php:219](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-sender.php#L219)
 ```php
 \apply_filters( 'http_headers_useragent', 'WordPress/' . $wp_version . '; ' . \get_bloginfo( 'url' ) )
 ```

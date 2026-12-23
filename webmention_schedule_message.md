@@ -20,7 +20,7 @@ add_filter( 'webmention_schedule_message', 'my_webmention_schedule_message_callb
 
 ## Files
 
-- [includes/class-receiver.php:355](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L355)
+- [includes/class-receiver.php:358](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L358)
 ```php
 \apply_filters( 'webmention_schedule_message', \esc_html__( 'Webmention is scheduled', 'webmention' ) )
 ```

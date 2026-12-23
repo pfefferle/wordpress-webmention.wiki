@@ -24,7 +24,7 @@ add_action( 'webmention_post_send', 'my_webmention_post_send_callback', 10, 4 );
 
 ## Files
 
-- [includes/class-sender.php:214](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-sender.php#L214)
+- [includes/class-sender.php:246](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-sender.php#L246)
 ```php
 \do_action( 'webmention_post_send', $response, $source, $target, $post_id )
 ```

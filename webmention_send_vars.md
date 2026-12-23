@@ -22,7 +22,7 @@ add_filter( 'webmention_send_vars', 'my_webmention_send_vars_callback', 10, 2 );
 
 ## Files
 
-- [includes/class-sender.php:204](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-sender.php#L204)
+- [includes/class-sender.php:236](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-sender.php#L236)
 ```php
 \apply_filters( 'webmention_send_vars', $body, $post_id )
 ```

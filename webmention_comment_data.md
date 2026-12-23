@@ -31,7 +31,7 @@ add_filter( 'webmention_comment_data', 'my_webmention_comment_data_callback' );
 
 ## Files
 
-- [includes/class-receiver.php:381](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L381)
+- [includes/class-receiver.php:389](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L389)
 ```php
 \apply_filters( 'webmention_comment_data', $commentdata )
 ```

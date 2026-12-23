@@ -23,7 +23,7 @@ add_filter( 'webmention_nomention_class', 'my_webmention_nomention_class_callbac
 
 ## Files
 
-- [includes/functions.php:351](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L351)
+- [includes/functions.php:353](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L353)
 ```php
 \apply_filters( 'webmention_nomention_class', 'nomention' )
 ```

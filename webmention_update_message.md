@@ -23,7 +23,7 @@ add_filter( 'webmention_update_message', 'my_webmention_update_message_callback'
 
 ## Files
 
-- [includes/class-receiver.php:495](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L495)
+- [includes/class-receiver.php:503](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/class-receiver.php#L503)
 ```php
 \apply_filters( 'webmention_update_message', \esc_html__( 'You already sent a Webmention for this target. The existing Webmention has been updated.', 'webmention' ) )
 ```
