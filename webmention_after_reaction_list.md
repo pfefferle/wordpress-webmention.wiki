@@ -14,7 +14,7 @@ add_action( 'webmention_after_reaction_list', 'my_webmention_after_reaction_list
 
 - [templates/comments.php:65](https://github.com/pfefferle/wordpress-webmention/blob/main/templates/comments.php#L65)
 ```php
-do_action( 'webmention_after_reaction_list' )
+\do_action( 'webmention_after_reaction_list' )
 ```
 
 

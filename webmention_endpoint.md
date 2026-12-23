@@ -4,25 +4,25 @@
 /**
  * Callback function for the 'webmention_endpoint' filter.
  *
- * @param mixed $rest_url 
+ * @param mixed $get_rest_url 
  * @return mixed The filtered value.
  */
-function my_webmention_endpoint_callback( $rest_url ) {
+function my_webmention_endpoint_callback( $get_rest_url ) {
     // Your code here.
-    return $rest_url;
+    return $get_rest_url;
 }
 add_filter( 'webmention_endpoint', 'my_webmention_endpoint_callback' );
 ```
 
 ## Parameters
 
-- `$rest_url`
+- `$get_rest_url`
 
 ## Files
 
 - [includes/functions.php:143](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L143)
 ```php
-apply_filters( 'webmention_endpoint', get_rest_url( null, '/webmention/1.0/endpoint' ) )
+\apply_filters( 'webmention_endpoint', \get_rest_url( null, '/webmention/1.0/endpoint' ) )
 ```
 
 

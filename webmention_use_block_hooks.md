@@ -25,7 +25,7 @@ add_filter( 'webmention_use_block_hooks', 'my_webmention_use_block_hooks_callbac
 
 - [includes/functions.php:714](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L714)
 ```php
-apply_filters( 'webmention_use_block_hooks', $use_block_hooks )
+\apply_filters( 'webmention_use_block_hooks', $use_block_hooks )
 ```
 
 

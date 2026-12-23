@@ -25,7 +25,7 @@ add_action( 'registered_webmention_comment_type', 'my_registered_webmention_comm
 
 - [includes/functions.php:31](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L31)
 ```php
-do_action( 'registered_webmention_comment_type', $comment_type, $comment_type_object )
+\do_action( 'registered_webmention_comment_type', $comment_type, $comment_type_object )
 ```
 
 

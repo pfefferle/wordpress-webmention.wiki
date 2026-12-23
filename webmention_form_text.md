@@ -24,7 +24,7 @@ add_filter( 'webmention_form_text', 'my_webmention_form_text_callback', 10, 2 );
 
 - [includes/functions.php:113](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L113)
 ```php
-apply_filters( 'webmention_form_text', $text, $post_id )
+\apply_filters( 'webmention_form_text', $text, $post_id )
 ```
 
 

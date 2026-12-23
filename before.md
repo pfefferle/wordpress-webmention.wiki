@@ -14,7 +14,7 @@ add_action( 'before', 'my_before_callback' );
 
 - [templates/comment.php:55](https://github.com/pfefferle/wordpress-webmention/blob/main/templates/comment.php#L55)
 ```php
-do_action( 'before' )
+\do_action( 'before' )
 ```
 
 

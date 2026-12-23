@@ -25,7 +25,7 @@ add_filter( 'webmention_nomention_class', 'my_webmention_nomention_class_callbac
 
 - [includes/functions.php:351](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L351)
 ```php
-apply_filters( 'webmention_nomention_class', 'nomention' )
+\apply_filters( 'webmention_nomention_class', 'nomention' )
 ```
 
 

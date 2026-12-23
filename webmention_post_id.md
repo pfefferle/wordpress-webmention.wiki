@@ -17,24 +17,24 @@ add_filter( 'webmention_post_id', 'my_webmention_post_id_callback', 10, 2 );
 
 ## Parameters
 
-- `$id` Other variable names: `$option`
+- `$id` Other variable names: `$get_option`
 - *`string`* `$url`
 
 ## Files
 
 - [includes/functions.php:175](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L175)
 ```php
-apply_filters( 'webmention_post_id', $id, $url )
+\apply_filters( 'webmention_post_id', $id, $url )
 ```
 
 - [includes/functions.php:179](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L179)
 ```php
-apply_filters( 'webmention_post_id', get_option( 'webmention_home_mentions' ), $url )
+\apply_filters( 'webmention_post_id', \get_option( 'webmention_home_mentions' ), $url )
 ```
 
 - [includes/functions.php:195](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L195)
 ```php
-apply_filters( 'webmention_post_id', $id, $url )
+\apply_filters( 'webmention_post_id', $id, $url )
 ```
 
 

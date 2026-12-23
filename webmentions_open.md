@@ -27,7 +27,7 @@ add_filter( 'webmentions_open', 'my_webmentions_open_callback', 10, 2 );
 
 - [includes/functions.php:612](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L612)
 ```php
-apply_filters( 'webmentions_open', $open, $post_id )
+\apply_filters( 'webmentions_open', $open, $post_id )
 ```
 
 

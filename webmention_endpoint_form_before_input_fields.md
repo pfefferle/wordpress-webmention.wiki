@@ -14,7 +14,7 @@ add_action( 'webmention_endpoint_form_before_input_fields', 'my_webmention_endpo
 
 - [templates/endpoint-form.php:126](https://github.com/pfefferle/wordpress-webmention/blob/main/templates/endpoint-form.php#L126)
 ```php
-do_action( 'webmention_endpoint_form_before_input_fields' )
+\do_action( 'webmention_endpoint_form_before_input_fields' )
 ```
 
 

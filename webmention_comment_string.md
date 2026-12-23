@@ -27,7 +27,7 @@ add_filter( 'webmention_comment_string', 'my_webmention_comment_string_callback'
 
 - [includes/functions.php:441](https://github.com/pfefferle/wordpress-webmention/blob/main/includes/functions.php#L441)
 ```php
-apply_filters( 'webmention_comment_string', $name, $type )
+\apply_filters( 'webmention_comment_string', $name, $type )
 ```
 
 
